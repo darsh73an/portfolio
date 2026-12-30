@@ -1,0 +1,44 @@
+{
+  "name": "darshan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "playwright test",
+    "github:refresh": "node scripts/refresh-github.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.3.8",
+    "cmdk": "^1.1.1",
+    "geist": "^1.10.0",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "simple-icons": "^16.42.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
